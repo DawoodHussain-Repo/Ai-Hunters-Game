@@ -1,0 +1,6 @@
+Episode,Hunter Reward,Prey Reward,Hunter Wins,Prey Wins,Epsilon
+Episode,Hunter Reward,Prey Reward,Hunter Wins,Prey Wins,Epsilon
+1,-15.3,155.3,0,1,0.9455112312734141
+2,207.7,-214.7,1,1,0.95
+3,-5.3,155.3,1,2,0.9455112312734141
+4,204.7,-214.7,2,2,0.95
